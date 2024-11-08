@@ -165,11 +165,20 @@ Chip-to-chip interconnect technologies are a critical component of modern comput
 
 # References
 [1] https://hpcat.seas.gwu.edu/Research06.html
+
 [2] https://en.wikipedia.org/wiki/NVLink
+
 [3] https://en.wikipedia.org/wiki/UCIe
+
 [4] https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
+
 [5] https://www.techtarget.com/searchdatacenter/definition/PCI-Express
+
 [6] https://www.amax.com/unleashing-next-level-gpu-performance-with-nvidia-nvlink/
+
 [7] https://blogs.nvidia.com/blog/what-is-nvidia-nvlink/
+
 [8] https://siliconangle.com/2024/08/16/nvlink-nvswitch-nvidias-secret-weapon-ai-wars/
+
 [9] https://en.wikipedia.org/wiki/NVLink
+
