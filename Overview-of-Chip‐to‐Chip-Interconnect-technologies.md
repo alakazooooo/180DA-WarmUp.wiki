@@ -51,7 +51,28 @@ Figure 2: PCIe architecture includes application, transaction, data link and phy
 
 ### PCI Express (PCIe)
 
-PCIe has been the industry standard for chip-to-chip communication for many years. It offers a good balance of performance, cost, and compatibility. The latest PCIe 5.0 specification provides up to 32 GT/s per lane[1].
+PCI Express (Peripheral Component Interconnect Express) has been the industry standard for chip-to-chip communication in personal computers and servers for many years. PCIe is a serial expansion bus standard that connects a computer to one or more peripheral devices[5].
+
+Key features of PCIe include:
+
+- Lower latency and higher data transfer rates compared to parallel buses
+- Point-to-point connections for each device
+- Scalability from one to 32 separate lanes
+- Backward compatibility between different PCIe versions
+
+The latest PCIe 5.0 specification provides up to 32 GT/s per lane. PCIe continues to evolve, with each new generation roughly doubling the bandwidth of the previous one.
+
+### Universal Chiplet Interconnect Express (UCIe)
+UCIe is an open specification for die-to-die interconnects, developed collaboratively by major industry players including AMD, Arm, Intel, and NVIDIA[8]. UCIe aims to standardize chiplet interconnects, enabling interoperability between chiplets from different manufacturers.
+
+Key features of UCIe include:
+
+- Support for both 2D and 2.5D packaging technologies
+- Physical layer based on PCIe 6.0, supporting up to 32 GT/s
+- Protocol layer based on Compute Express Link (CXL)
+- Scalability for future versions with higher bandwidth and 3D packaging support
+
+UCIe 1.0 was released in March 2022, with version 1.1 following in August 2023. The standard continues to evolve, with UCIe 2.0 released in August 2024, adding support for 3D packaging and improved system-level solutions[8].
 
 ### Intel's QuickPath Interconnect (QPI) and UltraPath Interconnect (UPI)
 
@@ -65,7 +86,7 @@ AMD's proprietary interconnect technology used in their CPUs and GPUs, designed 
 
 NVLink is NVIDIA's high-speed interconnect technology, specifically designed for GPU-to-GPU and GPU-to-CPU communication. It offers significantly higher bandwidth compared to PCIe[2].
 
-
+# NVLINK
 
 
 
@@ -81,3 +102,5 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 [2] https://en.wikipedia.org/wiki/NVLink
 [3] https://arxiv.org/html/2408.14090v1
 [4] https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
+[5] https://www.techtarget.com/searchdatacenter/definition/PCI-Express
+[8] https://en.wikipedia.org/wiki/UCIe
