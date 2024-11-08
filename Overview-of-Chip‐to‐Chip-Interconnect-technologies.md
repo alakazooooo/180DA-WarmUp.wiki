@@ -60,7 +60,7 @@ Source: https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
 
 ### PCI Express (PCIe)
 
-PCI Express (Peripheral Component Interconnect Express) has been the industry standard for chip-to-chip communication in personal computers and servers for many years. PCIe is a serial expansion bus standard that connects a computer to one or more peripheral devices[5].
+PCI Express (Peripheral Component Interconnect Express) has been the industry standard for chip-to-chip communication in personal computers and servers for many years. PCIe is a serial expansion bus standard that connects a computer to one or more peripheral devices.
 
 Key features of PCIe include:
 
@@ -72,7 +72,7 @@ Key features of PCIe include:
 The latest PCIe 5.0 specification provides up to 32 GT/s per lane. PCIe continues to evolve, with each new generation roughly doubling the bandwidth of the previous one.
 
 ### Universal Chiplet Interconnect Express (UCIe)
-UCIe is an open specification for die-to-die interconnects, developed collaboratively by major industry players including AMD, Arm, Intel, and NVIDIA[8]. UCIe aims to standardize chiplet interconnects, enabling interoperability between chiplets from different manufacturers.
+UCIe is an open specification for die-to-die interconnects, developed collaboratively by major industry players including AMD, Arm, Intel, and NVIDIA. UCIe aims to standardize chiplet interconnects, enabling interoperability between chiplets from different manufacturers.
 
 Key features of UCIe include:
 
@@ -81,19 +81,19 @@ Key features of UCIe include:
 - Protocol layer based on Compute Express Link (CXL)
 - Scalability for future versions with higher bandwidth and 3D packaging support
 
-UCIe 1.0 was released in March 2022, with version 1.1 following in August 2023. The standard continues to evolve, with UCIe 2.0 released in August 2024, adding support for 3D packaging and improved system-level solutions[8].
+UCIe 1.0 was released in March 2022, with version 1.1 following in August 2023. The standard continues to evolve, with UCIe 2.0 released in August 2024, adding support for 3D packaging and improved system-level solutions.
 
 ### Intel's QuickPath Interconnect (QPI) and UltraPath Interconnect (UPI)
 
-These technologies were developed by Intel for high-speed point-to-point links, primarily used in multi-processor systems[1].
+These technologies were developed by Intel for high-speed point-to-point links, primarily used in multi-processor systems.
 
 ### AMD's Infinity Fabric
 
-AMD's proprietary interconnect technology used in their CPUs and GPUs, designed to provide high bandwidth and low latency communication[1].
+AMD's proprietary interconnect technology used in their CPUs and GPUs, designed to provide high bandwidth and low latency communication.
 
 ### NVIDIA NVLink
 
-NVLink is NVIDIA's high-speed interconnect technology, specifically designed for GPU-to-GPU and GPU-to-CPU communication. It offers significantly higher bandwidth compared to PCIe[2].
+NVLink is NVIDIA's high-speed interconnect technology, specifically designed for GPU-to-GPU and GPU-to-CPU communication. It offers significantly higher bandwidth compared to PCIe.
 
 ![image](https://github.com/user-attachments/assets/bae0c786-b257-43c8-913f-7a6d7e1f7e7c)
 
@@ -166,11 +166,10 @@ Chip-to-chip interconnect technologies are a critical component of modern comput
 # References
 [1] https://hpcat.seas.gwu.edu/Research06.html
 [2] https://en.wikipedia.org/wiki/NVLink
-[3] 
+[3] https://en.wikipedia.org/wiki/UCIe
 [4] https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
 [5] https://www.techtarget.com/searchdatacenter/definition/PCI-Express
-[8] https://en.wikipedia.org/wiki/UCIe
-[1] https://www.amax.com/unleashing-next-level-gpu-performance-with-nvidia-nvlink/
-[2] https://blogs.nvidia.com/blog/what-is-nvidia-nvlink/
-[3] https://siliconangle.com/2024/08/16/nvlink-nvswitch-nvidias-secret-weapon-ai-wars/
-[4] https://en.wikipedia.org/wiki/NVLink
+[6] https://www.amax.com/unleashing-next-level-gpu-performance-with-nvidia-nvlink/
+[7] https://blogs.nvidia.com/blog/what-is-nvidia-nvlink/
+[8] https://siliconangle.com/2024/08/16/nvlink-nvswitch-nvidias-secret-weapon-ai-wars/
+[9] https://en.wikipedia.org/wiki/NVLink
