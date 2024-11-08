@@ -89,6 +89,8 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 # NVLINK
 
 
+<img width="931" alt="Screenshot-2023-12-01-at-1 53 08 PM" src="https://github.com/user-attachments/assets/a9553389-eb25-4307-84c2-8fb9883b607c">
+Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generation-applications-on-nvidia-gh200-delivers-accelerated-performance/
 
 
 
