@@ -1,5 +1,8 @@
 Chip-to-chip interconnect technologies are crucial components in modern computing systems, enabling high-speed communication between different processors, memory units, and other components within a computer or data center. As computing demands continue to grow, efficient interconnects have become increasingly important for system performance, scalability, and power efficiency. This article provides an overview of chip-to-chip interconnect technologies, with a particular focus on NVIDIA's NVLink and its applications in high performance computing.
 
+![image](https://github.com/user-attachments/assets/0f10f3a8-4b99-497e-bc5d-7e7a372d4ae8)
+Source: https://8kassociation.com/industry-info/8k-news/new-chip-scale-interconnect-advancements-to-boost-processing-including-8k-ecosystem/
+
 # Overview
 
 Chip-to-chip interconnects are communication links that allow different semiconductor chips or dies to exchange data within a package or system. These interconnects are essential for:
