@@ -92,6 +92,10 @@ AMD's proprietary interconnect technology used in their CPUs and GPUs, designed 
 
 NVLink is NVIDIA's high-speed interconnect technology, specifically designed for GPU-to-GPU and GPU-to-CPU communication. It offers significantly higher bandwidth compared to PCIe[2].
 
+![image](https://github.com/user-attachments/assets/bae0c786-b257-43c8-913f-7a6d7e1f7e7c)
+
+Source: https://wccftech.com/nvidia-blackwell-up-running-nvlink-upgraded-1-4-tbps-first-ever-fp4-genai-image/
+
 # NVLINK
 
 NVLink is NVIDIA's proprietary high-speed interconnect technology designed for efficient communication between GPUs and between GPUs and CPUs. It addresses the limitations of traditional PCIe connections by offering significantly higher bandwidth, lower latency, and more efficient data transfer.
