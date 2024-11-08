@@ -4,11 +4,11 @@ Chip-to-chip interconnect technologies are crucial components in modern computin
 
 Chip-to-chip interconnects are communication links that allow different semiconductor chips or dies to exchange data within a package or system. These interconnects are essential for:
 
-1. Enabling high-speed data transfer between chips
-2. Improving overall system performance
-3. Facilitating modular chip designs (chiplets)
-4. Reducing power consumption
-5. Enhancing scalability of semiconductor systems
+1. **Performance**: They directly impact system performance by determining how quickly data can be transferred between components.
+2. **Scalability**: Efficient interconnects allow for easier scaling of computing systems.
+3. **Power Efficiency**: Well-designed interconnects can significantly reduce power consumption.
+4. **Flexibility**: Advanced interconnects enable more flexible system architectures, facilitating modular chip designs (chiplets).
+
 
 As traditional methods of improving processor performance through silicon scaling have slowed, chip designers have turned to multi-chip modules and chiplet-based designs to continue advancing performance. This approach requires efficient chip-to-chip communication, driving the development of advanced interconnect technologies. 
 Chip-to-chip interconnects are essential for scaling up computational power by connecting multiple CPUs and GPUs. They enable faster training of large AI models, improve performance for data-intensive scientific simulations, and allow for more efficient parallel processing across multiple chips. As computing demands continue to grow, especially in fields like AI and machine learning, efficient chip-to-chip communication becomes increasingly critical for pushing the boundaries of what's possible in computational capabilities.
@@ -16,6 +16,23 @@ Chip-to-chip interconnects are essential for scaling up computational power by c
 ![Screenshot 2024-11-08 at 1 27 33 PM](https://github.com/user-attachments/assets/a8ddfa87-0703-4032-b509-aeb66c0a3544)
 
 
+# Types of Chip-to-Chip Interconnects
+
+### PCI Express (PCIe)
+
+PCIe has been the industry standard for chip-to-chip communication for many years. It offers a good balance of performance, cost, and compatibility. The latest PCIe 5.0 specification provides up to 32 GT/s per lane[1].
+
+### Intel's QuickPath Interconnect (QPI) and UltraPath Interconnect (UPI)
+
+These technologies were developed by Intel for high-speed point-to-point links, primarily used in multi-processor systems[1].
+
+### AMD's Infinity Fabric
+
+AMD's proprietary interconnect technology used in their CPUs and GPUs, designed to provide high bandwidth and low latency communication[1].
+
+### NVIDIA NVLink
+
+NVLink is NVIDIA's high-speed interconnect technology, specifically designed for GPU-to-GPU and GPU-to-CPU communication. It offers significantly higher bandwidth compared to PCIe[2].
 
 
 
