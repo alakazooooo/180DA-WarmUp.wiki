@@ -142,3 +142,7 @@ Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generati
 [4] https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
 [5] https://www.techtarget.com/searchdatacenter/definition/PCI-Express
 [8] https://en.wikipedia.org/wiki/UCIe
+[1] https://www.amax.com/unleashing-next-level-gpu-performance-with-nvidia-nvlink/
+[2] https://blogs.nvidia.com/blog/what-is-nvidia-nvlink/
+[3] https://siliconangle.com/2024/08/16/nvlink-nvswitch-nvidias-secret-weapon-ai-wars/
+[4] https://en.wikipedia.org/wiki/NVLink
