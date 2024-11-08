@@ -127,18 +127,21 @@ Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generati
 
 
 # Comparison of Interconnect Technologies
-While PCIe remains the most widely used interconnect standard, specialized technologies like NVLink offer significant advantages in certain scenarios:
+While PCIe remains the most widely used interconnect standard, specialized technologies offer significant advantages in certain scenarios. 
 
-| Feature | PCIe 5.0 | NVLink 4.0 | UCIe 1.0 |
-|---------|----------|------------|----------|
-| Bandwidth per link | 32 GT/s | 50 GB/s | 32 GT/s |
-| Latency | ~20ns | <2ns | <2ns |
-| Power efficiency | Baseline | 25x better | 20x better |
-| Topology | Hub and spoke | Mesh | Flexible |
-| Standardization | Open standard | Proprietary | Open standard |
 
-NVLink offers superior bandwidth and latency compared to PCIe, making it ideal for GPU-intensive workloads. However, its proprietary nature limits its adoption outside of NVIDIA ecosystems. UCIe aims to provide similar performance benefits while maintaining an open standard, potentially enabling wider adoption and interoperability between chiplets from different manufacturers[1][8].
+| Technology | Bandwidth | Latency | Scalability | Typical Applications | Unique Characteristics |
+|------------|-----------|---------|-------------|----------------------|------------------------|
+| PCIe 5.0   | 128 GB/s  | 10 ns   | High        | General purpose      | Industry standard, PAM4 signaling |
+| UCIe 1.0   | 1000 GB/s | 2 ns    | High        | Chiplet integration  | Interoperability between chiplet vendors |
+| Intel QPI  | 25.6 GB/s | 130 ns  | Medium      | Multi-CPU systems    | Proprietary Intel technology |
+| Intel UPI  | 41.6 GB/s | 100 ns  | Medium      | Multi-CPU systems    | Successor to QPI |
+| AMD IF     | 100 GB/s  | 5 ns    | Medium      | AMD CPUs and GPUs    | Scalable network-on-chip architecture |
+| NVLink 4.0 | 900 GB/s  | 5 ns    | High        | GPU-intensive tasks  | Point-to-point GPU connectivity |
 
+Note: Bandwidth and latency values are approximate and may vary based on specific implementations and configurations.
+
+Each interconnect technology has its strengths and specific use cases. NVLink stands out with the highest bandwidth, making it ideal for GPU-intensive workloads, while UCIe offers the lowest latency and promises interoperability between different chiplet vendors. PCIe remains the most widely adopted standard, offering a balance of performance and compatibility, while Intel's and AMD's proprietary solutions cater to their respective CPU architectures.
 
 
 # Conclusion
