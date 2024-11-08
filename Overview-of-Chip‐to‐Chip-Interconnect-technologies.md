@@ -17,3 +17,16 @@ Chip-to-chip interconnects are essential for scaling up computational power by c
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+# References
+https://arxiv.org/html/2408.14090v1
