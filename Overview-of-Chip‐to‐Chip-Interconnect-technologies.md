@@ -46,4 +46,6 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 
 
 # References
-https://arxiv.org/html/2408.14090v1
+[1] https://hpcat.seas.gwu.edu/Research06.html
+[2] https://en.wikipedia.org/wiki/NVLink
+[3] https://arxiv.org/html/2408.14090v1
