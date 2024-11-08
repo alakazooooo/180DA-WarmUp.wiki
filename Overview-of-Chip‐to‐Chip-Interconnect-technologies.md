@@ -18,6 +18,7 @@ As traditional methods of improving processor performance through silicon scalin
 Chip-to-chip interconnects are essential for scaling up computational power by connecting multiple CPUs and GPUs. They enable faster training of large AI models, improve performance for data-intensive scientific simulations, and allow for more efficient parallel processing across multiple chips. As computing demands continue to grow, especially in fields like AI and machine learning, efficient chip-to-chip communication becomes increasingly critical for pushing the boundaries of what's possible in computational capabilities.
 
 ![Screenshot 2024-11-08 at 1 27 33 PM](https://github.com/user-attachments/assets/a8ddfa87-0703-4032-b509-aeb66c0a3544)
+Figure 2: Node architecture using different interconnect technologies
 Source: https://arxiv.org/html/2408.14090v1
 
 # Implementation of Chip-to-Chip Interconnects
@@ -49,7 +50,7 @@ There are two main categories:
 These layers work together to provide reliable, high-speed communication between PCIe devices. The Transaction Layer creates data packets, the Data Link Layer adds reliability features, and the Physical Layer converts data into electrical signals for transmission over the PCIe link.
 
 ![image](https://github.com/user-attachments/assets/86eced1e-ed0a-4b2d-afaa-703d7b82c5bc)
-Figure 2: PCIe architecture includes application, transaction, data link and physical layers.
+Figure 3: PCIe architecture includes application, transaction, data link and physical layers.
 Source: https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
 
 
@@ -94,6 +95,7 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 
 ![image](https://github.com/user-attachments/assets/bae0c786-b257-43c8-913f-7a6d7e1f7e7c)
 
+Figure 4: Blackwell GPU in production showing physical NVlink devices
 Source: https://wccftech.com/nvidia-blackwell-up-running-nvlink-upgraded-1-4-tbps-first-ever-fp4-genai-image/
 
 # NVLINK
@@ -128,6 +130,7 @@ As AI and machine learning models become increasingly complex and data-intensive
 
 
 <img width="931" alt="Screenshot-2023-12-01-at-1 53 08 PM" src="https://github.com/user-attachments/assets/a9553389-eb25-4307-84c2-8fb9883b607c">
+Figure 5: Grace Hopper Superchip Architecture
 Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generation-applications-on-nvidia-gh200-delivers-accelerated-performance/ 
 
 
