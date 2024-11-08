@@ -70,14 +70,13 @@ Key features of PCIe include:
 - Scalability from one to 32 separate lanes
 - Backward compatibility between different PCIe versions
 
-The latest PCIe 5.0 specification provides up to 32 GT/s per lane. PCIe continues to evolve, with each new generation roughly doubling the bandwidth of the previous one.
+The latest PCIe 5.0 specification provides up to 32 GT/s (Gigatransfers per second) per lane. PCIe continues to evolve, with each new generation roughly doubling the bandwidth of the previous one.
 
 ### Universal Chiplet Interconnect Express (UCIe)
 UCIe is an open specification for die-to-die interconnects, developed collaboratively by major industry players including AMD, Arm, Intel, and NVIDIA. UCIe aims to standardize chiplet interconnects, enabling interoperability between chiplets from different manufacturers.
 
 Key features of UCIe include:
 
-- Support for both 2D and 2.5D packaging technologies
 - Physical layer based on PCIe 6.0, supporting up to 32 GT/s
 - Protocol layer based on Compute Express Link (CXL)
 - Scalability for future versions with higher bandwidth and 3D packaging support
