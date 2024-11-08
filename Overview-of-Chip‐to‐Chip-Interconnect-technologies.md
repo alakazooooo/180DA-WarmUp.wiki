@@ -15,6 +15,37 @@ Chip-to-chip interconnects are essential for scaling up computational power by c
 
 ![Screenshot 2024-11-08 at 1 27 33 PM](https://github.com/user-attachments/assets/a8ddfa87-0703-4032-b509-aeb66c0a3544)
 
+# Implementation of Chip-to-Chip Interconnects
+
+### 1. Purpose:
+Chip-to-chip interconnects allow for the transfer of data, power, and control signals between multiple chips, enabling them to work together efficiently in complex systems.
+
+### 2. Types of Interconnects:
+There are two main categories:
+- On-chip interconnects: Connect different functional modules within a single chip
+- Off-chip interconnects: Connect separate chips on a circuit board or within a package
+
+### 3. Communication Methods:
+
+- Serial communication: Data is sent one bit at a time over a single channel
+- Parallel communication: Multiple bits are sent simultaneously over parallel channels
+
+### 4. Key Features:
+
+- High Bandwidth: Modern interconnects like NVLink 4.0 can provide up to 900 GB/s of bidirectional bandwidth per GPU.
+- Low Latency: Minimizing delay in data transfer is crucial for system performance.
+- Scalability: Ability to connect multiple chips efficiently.
+- Power Efficiency: Reducing power consumption while maintaining high performance.
+
+### 5. Design: (example with PCIe architecture)
+- Transaction Layer: The uppermost layer, responsible for creating and managing PCI Express request and completion transactions. It generates and processes Transaction Layer Packets (TLPs), which carry data and commands between devices.
+- Data Link Layer: The middle layer, ensuring data integrity and managing flow control. It adds sequence numbers and error checking (LCRC) to TLPs, handles packet acknowledgment and retransmission, and manages Data Link Layer Packets (DLLPs) for link-specific operations.
+- Physical Layer: The lowest layer, divided into logical and electrical sub-blocks. The logical sub-block handles data scrambling, encoding, and packet framing. The electrical sub-block manages the actual transmission of data, including serialization/deserialization, clock recovery, and differential signaling.
+These layers work together to provide reliable, high-speed communication between PCIe devices. The Transaction Layer creates data packets, the Data Link Layer adds reliability features, and the Physical Layer converts data into electrical signals for transmission over the PCIe link.
+
+![image](https://github.com/user-attachments/assets/86eced1e-ed0a-4b2d-afaa-703d7b82c5bc)
+Figure 2: PCIe architecture includes application, transaction, data link and physical layers.
+
 
 # Types of Chip-to-Chip Interconnects
 
@@ -49,3 +80,4 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 [1] https://hpcat.seas.gwu.edu/Research06.html
 [2] https://en.wikipedia.org/wiki/NVLink
 [3] https://arxiv.org/html/2408.14090v1
+[4] https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
