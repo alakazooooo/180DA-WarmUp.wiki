@@ -126,9 +126,18 @@ Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generati
 
 
 # Comparison of Interconnect Technologies
+While PCIe remains the most widely used interconnect standard, specialized technologies like NVLink offer significant advantages in certain scenarios:
 
+| Feature | PCIe 5.0 | NVLink 4.0 | UCIe 1.0 |
+|---------|----------|------------|----------|
+| Bandwidth per link | 32 GT/s | 50 GB/s | 32 GT/s |
+| Latency | ~20ns | <2ns | <2ns |
+| Power efficiency | Baseline | 25x better | 20x better |
+| Topology | Hub and spoke | Mesh | Flexible |
+| Standardization | Open standard | Proprietary | Open standard |
 
-# Future Directions
+NVLink offers superior bandwidth and latency compared to PCIe, making it ideal for GPU-intensive workloads. However, its proprietary nature limits its adoption outside of NVIDIA ecosystems. UCIe aims to provide similar performance benefits while maintaining an open standard, potentially enabling wider adoption and interoperability between chiplets from different manufacturers[1][8].
+
 
 
 # Conclusion
