@@ -14,7 +14,7 @@ As traditional methods of improving processor performance through silicon scalin
 Chip-to-chip interconnects are essential for scaling up computational power by connecting multiple CPUs and GPUs. They enable faster training of large AI models, improve performance for data-intensive scientific simulations, and allow for more efficient parallel processing across multiple chips. As computing demands continue to grow, especially in fields like AI and machine learning, efficient chip-to-chip communication becomes increasingly critical for pushing the boundaries of what's possible in computational capabilities.
 
 ![Screenshot 2024-11-08 at 1 27 33 PM](https://github.com/user-attachments/assets/a8ddfa87-0703-4032-b509-aeb66c0a3544)
-Source:
+Source: https://arxiv.org/html/2408.14090v1
 
 # Implementation of Chip-to-Chip Interconnects
 
@@ -92,7 +92,7 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 
 
 <img width="931" alt="Screenshot-2023-12-01-at-1 53 08 PM" src="https://github.com/user-attachments/assets/a9553389-eb25-4307-84c2-8fb9883b607c">
-Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generation-applications-on-nvidia-gh200-delivers-accelerated-performance/
+Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generation-applications-on-nvidia-gh200-delivers-accelerated-performance/ 
 
 
 
@@ -111,7 +111,7 @@ Source: https://developer.nvidia.com/blog/deploying-retrieval-augmented-generati
 # References
 [1] https://hpcat.seas.gwu.edu/Research06.html
 [2] https://en.wikipedia.org/wiki/NVLink
-[3] https://arxiv.org/html/2408.14090v1
+[3] 
 [4] https://blog.teledynelecroy.com/2021/07/anatomy-of-pcie-link.html
 [5] https://www.techtarget.com/searchdatacenter/definition/PCI-Express
 [8] https://en.wikipedia.org/wiki/UCIe
