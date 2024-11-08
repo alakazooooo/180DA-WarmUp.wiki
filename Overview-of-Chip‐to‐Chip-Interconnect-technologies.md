@@ -148,8 +148,8 @@ While PCIe remains the most widely used interconnect standard, specialized techn
 
 | Technology | Bandwidth | Latency | Scalability | Typical Applications | Unique Characteristics |
 |------------|-----------|---------|-------------|----------------------|------------------------|
-| PCIe 5.0   | 128 GB/s  | 10 ns   | High        | General purpose      | Industry standard, PAM4 signaling |
-| UCIe 1.0   | 1000 GB/s | 2 ns    | High        | Chiplet integration  | Interoperability between chiplet vendors |
+| PCIe 5.0   | 32 GT/s  | 10 ns   | High        | General purpose      | Industry standard, PAM4 signaling |
+| UCIe 1.0   | 32 GT/s | 2 ns    | High        | Chiplet integration  | Interoperability between chiplet vendors |
 | Intel QPI  | 25.6 GB/s | 130 ns  | Medium      | Multi-CPU systems    | Proprietary Intel technology |
 | Intel UPI  | 41.6 GB/s | 100 ns  | Medium      | Multi-CPU systems    | Successor to QPI |
 | AMD IF     | 100 GB/s  | 5 ns    | Medium      | AMD CPUs and GPUs    | Scalable network-on-chip architecture |
