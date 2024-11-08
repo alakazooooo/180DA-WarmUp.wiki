@@ -13,4 +13,5 @@ Chip-to-chip interconnects are communication links that allow different semicond
 As traditional methods of improving processor performance through silicon scaling have slowed, chip designers have turned to multi-chip modules and chiplet-based designs to continue advancing performance. This approach requires efficient chip-to-chip communication, driving the development of advanced interconnect technologies. 
 Chip-to-chip interconnects are essential for scaling up computational power by connecting multiple CPUs and GPUs. They enable faster training of large AI models, improve performance for data-intensive scientific simulations, and allow for more efficient parallel processing across multiple chips. As computing demands continue to grow, especially in fields like AI and machine learning, efficient chip-to-chip communication becomes increasingly critical for pushing the boundaries of what's possible in computational capabilities.
 
+![image](https://github.com/user-attachments/assets/81d48a50-58dd-4c10-8749-2c7b85ffdef2)
 
