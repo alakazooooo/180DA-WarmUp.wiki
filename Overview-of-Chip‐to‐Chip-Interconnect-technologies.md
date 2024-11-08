@@ -92,7 +92,7 @@ NVLink is NVIDIA's high-speed interconnect technology, specifically designed for
 
 NVLink is NVIDIA's proprietary high-speed interconnect technology designed for efficient communication between GPUs and between GPUs and CPUs. It addresses the limitations of traditional PCIe connections by offering significantly higher bandwidth, lower latency, and more efficient data transfer.
 
-Key features of NVLink include:
+### Key features:
 1. High bandwidth: Up to 900 GB/s bidirectional bandwidth per GPU with NVLink 4.0
 2. Scalability: Multiple links per device, allowing for GPU clusters
 3. Mesh networking: Direct communication between devices
@@ -102,7 +102,7 @@ NVLink has evolved through several generations, with each iteration improving ba
 
 The technology's architecture differs from PCIe by allowing multiple links per device and using mesh networking for direct communication. This design enables extremely high aggregate bandwidth, crucial for AI, machine learning, and high-performance computing applications.
 
-NVLink's benefits include:
+### Benefits:
 1. Efficient multi-GPU systems for parallel processing
 2. Faster training of large AI models
 3. Support for complex scientific simulations and data analysis
@@ -110,6 +110,7 @@ NVLink's benefits include:
 
 NVIDIA has implemented NVLink in various high-performance computing systems, such as the DGX series, demonstrating its scalability and performance benefits in multi-GPU configurations. 
 
+### NVLINK-C2C
 NVLink-C2C (Chip-to-Chip) is an advanced interconnect technology developed by NVIDIA, designed to enable high-speed, coherent communication between different chips and dies in computing systems. This ultra-fast chip-to-chip and die-to-die interconnect allows custom dies to coherently interconnect with NVIDIA's GPUs, CPUs, DPUs, NICs, and SOCs. The technology offers significant improvements over PCIe Gen 5, including up to 25 times more energy efficiency and 90 times more area efficiency, while enabling coherent interconnect bandwidth of 900 GB/s or higher.
 
 A key feature of NVLink-C2C is its use of single-ended signaling at 40Gbps/pin, which contributes to its high performance and efficiency. The technology supports the Arm AMBA Coherent Hub Interface (AMBA CHI) protocol, with NVIDIA and Arm collaborating to enhance this protocol for fully coherent and secure accelerators. NVLink-C2C is used in NVIDIA's Grace Superchip family and the Grace Hopper Superchip, demonstrating its capabilities in high-performance computing applications. NVIDIA has also opened NVLink-C2C for semi-custom silicon-level integration, potentially enabling new levels of performance and efficiency in AI, machine learning, and data analytics applications.
